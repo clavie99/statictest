@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/posts/layout,_N_T_/posts/dynamic-routing/layout,_N_T_/posts/dynamic-routing/page,_N_T_/posts/dynamic-routing"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/posts/dynamic-routing/__PAGE__",
+    "/posts/dynamic-routing",
+    "/posts",
+    "/_index",
+    "/_head"
+  ]
+}

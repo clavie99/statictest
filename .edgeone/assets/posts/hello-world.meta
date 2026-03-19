@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/posts/layout,_N_T_/posts/hello-world/layout,_N_T_/posts/hello-world/page,_N_T_/posts/hello-world"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/posts/hello-world/__PAGE__",
+    "/posts/hello-world",
+    "/posts",
+    "/_index",
+    "/_head"
+  ]
+}
